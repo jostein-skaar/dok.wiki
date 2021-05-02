@@ -13,6 +13,7 @@ La meg skrive det ned, så kanskje jeg husker det.
   - "outDir": "out": Jeg bruker "out" her. Default er side om side med ts-filene.
   - "sourceMap": true: Trengs for debugging.
   - module:
+    - ESM ble fullt støttet av node 1x. Fra node 12
     - CommonJS: Sannsynligvis det man ønsker for node-prosjekter. Hvorfor? (Default hvis target er ES3 eller ES5.)
     - ES2015/ES6: Default dersom target er ES2015/ES6 eller nyere.
     - ES2020
