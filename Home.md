@@ -9,11 +9,11 @@ La meg skrive det ned, så kanskje jeg husker det.
 - "exclude": [] - Filer og patterns fra include som skal ekskluderes
 - "compilerOptions": {}
   - "target": ES2015/ES6 er et fint utgangspunkt
-  - "rootDir":
-  - "outDir":
+  - "rootDir": "src": Jeg bruker "src" her. Default er den lengste felles stien for ts-filer.
+  - "outDir": "out": Jeg bruker "out" her. Default er side om side med ts-filene.
   - "sourceMap": true: Trengs for debugging.
   - module:
-    - CommonJS: Sannsynligvis det man ønsker for node-prosjekter. (Default hvis target er ES3 eller ES5.)
+    - CommonJS: Sannsynligvis det man ønsker for node-prosjekter. Hvorfor? (Default hvis target er ES3 eller ES5.)
     - ES2015/ES6: Default dersom target er ES2015/ES6 eller nyere.
     - ES2020
     - ESNext: Betyr den høyeste versjonen som installert TypeScript-versjon støtter.
