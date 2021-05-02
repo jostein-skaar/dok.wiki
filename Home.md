@@ -8,9 +8,10 @@ La meg skrive det ned, så kanskje jeg husker det.
 - "include": [] - Filer og patterns som skal være med
 - "exclude": [] - Filer og patterns fra include som skal ekskluderes
 - "compilerOptions": {}
-  - target: ES2015/ES6 er et fint utgangspunkt
-  - rootDir:
-  - outDir:
+  - "target": ES2015/ES6 er et fint utgangspunkt
+  - "rootDir":
+  - "outDir":
+  - "sourceMap": true: Trengs for debugging.
   - module:
     - CommonJS: Sannsynligvis det man ønsker for node-prosjekter. (Default hvis target er ES3 eller ES5.)
     - ES2015/ES6: Default dersom target er ES2015/ES6 eller nyere.
