@@ -4,12 +4,13 @@ La meg skrive det ned, så kanskje jeg husker det.
 
 ## [tsconfig.json](https://www.typescriptlang.org/tsconfig)
 * "files": [] - Liste med filer. Trenger egentlig bare "include" eller denne, men kan bruke begge.
-* "include": [] - Filer og patterns som skal være med
-* "exclude": [] - Filer og patterns fra include som skal ekskluderes
+* "include": [] - Filer og patterns som skal være med-
+* "exclude": [] - Filer og patterns fra include som skal ekskluderes-
 * "compilerOptions": {}
-  * target: ES2015/ES6 er et fint utgangspunkt
+  * target: ES2015/ES6 er et fint utgangspunkt-
   * rootDir: 
   * outDir: 
+  * "sourceMap": true: Trengs for debugging.
 
 
 # NPM
