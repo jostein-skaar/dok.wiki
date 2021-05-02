@@ -21,7 +21,7 @@ La meg skrive det ned, så kanskje jeg husker det.
 
 # NPM
 
-- Fra NPM 7 vil peerDependencies automatisk installeres.
+- Fra NPM 7 vil peerDependencies installeres automatisk.
 
 ## [packages.json](https://docs.npmjs.com/cli/v7/configuring-npm/package-json)
 
