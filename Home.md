@@ -18,6 +18,7 @@ La meg skrive det ned, så kanskje jeg husker det.
     - ES2015/ES6: Default dersom target er ES2015/ES6 eller nyere.
     - ES2020
     - ESNext: Betyr den høyeste versjonen som installert TypeScript-versjon støtter.
+  - "moduleResolution": "node": Dette er det som gjelder nå. "classic" var standard for TypeScript tidligere, men er nå med kun for bakoverkompatibilitet [mer info](https://www.typescriptlang.org/docs/handbook/module-resolution.html).
   - lib: []: Matcher det som står i "target". Kan endres hvis man for eksempel trenger DOM (windows, document, etc).
 
 Sjekk ut muligheter for å lage en base [tsconfig.json](https://github.com/sindresorhus/tsconfig/blob/main/tsconfig.json).
