@@ -37,14 +37,15 @@ Nyttig lesestoff rundt Node og ESM:
 ## [packages.json](https://docs.npmjs.com/cli/v7/configuring-npm/package-json)
 
 - "main": "": 
-- ["exports"](https://nodejs.org/api/packages.html#packages_exports): Object | string | string[]: Kom med Node.js 12 som alternativ til "main".
+- "[exports](https://nodejs.org/api/packages.html#packages_exports)": Object | string | string[]: Kom med Node.js 12 som alternativ til "main".
 - "private": true: Da blir den ikke publisert til npm.
-- "files": []:
-- "scripts": {}: Noen nyttige:
+- "files": []: Hvilke filer som skal være med når pakken installeres av noen. Default er ["*"], som betyr alle filer (unntatt hvis det er en .gitignore eller .npmignore). Noen filer er alltid med uansett (package.json, README.md, m.fl.) mens noen er alltid unntatt (.git, .npmrc, node_modules).
+- "[scripts](https://docs.npmjs.com/cli/v7/using-npm/scripts)": {}: Noen nyttige:
   - "start": 
   - "test": 
   - "build": 
-  - "prepare": 
+  - "prepare": Kjører blant annet i forbindelse med `npm publish`.
+
 
 - "peerDependencies": []: Fra NPM 7 vil denne installeres automatisk.
 - "devDependencies": []
