@@ -13,7 +13,7 @@ La meg skrive det ned, så kanskje jeg husker det.
   - "outDir": "out": Jeg bruker "out" her. Default er side om side med ts-filene.
   - "sourceMap": true: Trengs for debugging.
   - module: Default via target er kanskje bra nok i mange tilfeller nå. Altså utelat hele feltet.
-    - ESM ble fullt støttet fra Node.js 13.2.0. Tidligere kunne man bruke flagget --experimental-module.
+    - ESM ble fullt støttet fra Node.js 13.2.0. Tidligere kunne man bruke et flagg.
     - CommonJS: Sannsynligvis det man ønsker for node-prosjekter. Hvorfor? (Default hvis target er ES3 eller ES5.)
     - ES2015/ES6: Default dersom target er ES2015/ES6 eller nyere.
     - ES2020
@@ -23,7 +23,8 @@ La meg skrive det ned, så kanskje jeg husker det.
 Sjekk ut muligheter for å lage en base [tsconfig.json](https://github.com/sindresorhus/tsconfig/blob/main/tsconfig.json).
 
 # Node.js
-Node 12 støtter ESM med 
+Node.js 13.2.0 kommer med full ESM-støtte. Node.js 12 støtter ESM via flagget --experimental-module.
+
 Nyttig lesestoff rundt Node og ESM:
 - [Get Ready For ESM](https://blog.sindresorhus.com/get-ready-for-esm-aa53530b3f77)
 - [Node Modules at War: Why CommonJS and ES Modules Can’t Get Along](https://redfin.engineering/node-modules-at-war-why-commonjs-and-es-modules-cant-get-along-9617135eeca1)
