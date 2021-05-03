@@ -22,7 +22,7 @@ La meg skrive det ned, så kanskje jeg husker det.
 
 Sjekk ut muligheter for å lage en base [tsconfig.json](https://github.com/sindresorhus/tsconfig/blob/main/tsconfig.json).
 
-# Node.js
+# [Node.js](https://nodejs.org/api/packages.html) og NPM
 Node.js 13.2.0 kommer med full ESM-støtte. Node.js 12 støtter ESM via flagget --experimental-module.
 
 Nyttig lesestoff rundt Node og ESM:
@@ -32,13 +32,10 @@ Nyttig lesestoff rundt Node og ESM:
 
 > Pure ESM: This has the benefit that it’s easier to set up. You just add "type": "module" to your package.json, require Node.js 12, update docs & code examples, and do a major release. - Sindre Sorhus 
 
-# NPM
-
-- Fra NPM 7 vil peerDependencies installeres automatisk.
-
 ## [packages.json](https://docs.npmjs.com/cli/v7/configuring-npm/package-json)
 
 - "main": "": 
+- ["exports"](https://nodejs.org/api/packages.html#packages_exports): Object | string | string[]: Kom med Node.js 12 som alternativ til "main".
 - "private": true: Da blir den ikke publisert til npm.
 - "files": []:
 - "scripts": {}: Noen nyttige:
@@ -47,7 +44,7 @@ Nyttig lesestoff rundt Node og ESM:
   - "build": 
   - "prepare": 
 
-- "peerDependencies": []
+- "peerDependencies": []: Fra NPM 7 vil denne installeres automatisk.
 - "devDependencies": []
 - "dependencies": []
 - "type": "module": Da sier vi at js-filer lastes som ESM.
