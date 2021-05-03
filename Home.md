@@ -28,6 +28,8 @@ Node.js 13.2.0 kommer med full ESM-støtte. Node.js 12 støtter ESM via flagget 
 Nyttig lesestoff rundt Node og ESM:
 - [Get Ready For ESM](https://blog.sindresorhus.com/get-ready-for-esm-aa53530b3f77)
 - [Node Modules at War: Why CommonJS and ES Modules Can’t Get Along](https://redfin.engineering/node-modules-at-war-why-commonjs-and-es-modules-cant-get-along-9617135eeca1)
+- [Node.js/api/esm](https://nodejs.org/api/esm.html)
+- [MDN: JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
 
 
 > Pure ESM: This has the benefit that it’s easier to set up. You just add "type": "module" to your package.json, require Node.js 12, update docs & code examples, and do a major release. - Sindre Sorhus 
