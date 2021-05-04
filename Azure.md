@@ -12,3 +12,6 @@ Brukes lettest slik: `"StorageAccountConnectionString": "UseDevelopmentStorage=t
 
 [Linux](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
 `"TZ": "Europe/Oslo"`
+
+# Terraform
+[Storage Account som backend for state](https://www.terraform.io/docs/language/settings/backends/azurerm.html)
