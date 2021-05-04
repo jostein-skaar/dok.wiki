@@ -5,3 +5,10 @@
 Lokal utvikling med [Storage Emulator](https://docs.microsoft.com/en-us/azure/storage/common/storage-use-emulator).
 
 Brukes lettest slik: `"StorageAccountConnectionString": "UseDevelopmentStorage=true",`
+
+# Tid
+[Windows](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/default-time-zones)
+`"WEBSITE_TIME_ZONE": "W. Europe Standard Time"`
+
+[Linux](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
+`"TZ": "Europe/Oslo"`
