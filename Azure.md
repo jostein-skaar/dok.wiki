@@ -1,5 +1,9 @@
 # Azure Functions
 
+## [Regioner / locations](https://github.com/Azure/azure-extensions-cli/blob/master/regions.go)
+Innputt blir normalisert med `region.ToLower()` og `region.Replace(' ', '')`. Det betyr at "West Europe", "WestEurope" og "westeurope" i praksis blir det samme.
+
+
 [Azure Functions Core Tools](https://github.com/Azure/azure-functions-core-tools) last ned msi eller: `npm i -g azure-functions-core-tools@3 --unsafe-perm true`
 
 Lokal utvikling med [Storage Emulator](https://docs.microsoft.com/en-us/azure/storage/common/storage-use-emulator).
