@@ -20,4 +20,7 @@ Brukes lettest slik: `"StorageAccountConnectionString": "UseDevelopmentStorage=t
 Uansett, dette fungerer ikke for Linuz Consumption Plan per nå [mer info](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer?tabs=csharp#ncrontab-time-zones).
 
 # Terraform
+
+## State i backend
+[Tutorial: Store Terraform state in Azure Storage](https://docs.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage)
 [Storage Account som backend for state](https://www.terraform.io/docs/language/settings/backends/azurerm.html)
