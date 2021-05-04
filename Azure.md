@@ -15,7 +15,9 @@ Brukes lettest slik: `"StorageAccountConnectionString": "UseDevelopmentStorage=t
 `"WEBSITE_TIME_ZONE": "W. Europe Standard Time"`
 
 [Linux](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
-`"TZ": "Europe/Oslo"`
+`"TZ": "Europe/Oslo"` eller er det WEBSITE_TIME_ZONE for Linux også?
+
+Uansett, dette fungerer ikke for Linuz Consumption Plan per nå [mer info](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer?tabs=csharp#ncrontab-time-zones).
 
 # Terraform
 [Storage Account som backend for state](https://www.terraform.io/docs/language/settings/backends/azurerm.html)
