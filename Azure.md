@@ -21,6 +21,11 @@ Uansett, dette fungerer ikke for Linuz Consumption Plan per nå [mer info](https
 
 # Terraform
 
+## GitHub Actions
+[GitHub Action - Setup Terraform](https://github.com/marketplace/actions/hashicorp-setup-terraform)
+[Automate Terraform with GitHub Actions](https://learn.hashicorp.com/tutorials/terraform/github-actions)
+[Azure Provider: Authenticating using a Service Principal with a Client Secret](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/guides/service_principal_client_secret)
+
 ## State i backend
 [Tutorial: Store Terraform state in Azure Storage](https://docs.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage)
 [Storage Account som backend for state](https://www.terraform.io/docs/language/settings/backends/azurerm.html)
