@@ -26,6 +26,38 @@ Uansett, dette fungerer ikke for Linuz Consumption Plan per nå [mer info](https
 [Automate Terraform with GitHub Actions](https://learn.hashicorp.com/tutorials/terraform/github-actions)
 [Azure Provider: Authenticating using a Service Principal with a Client Secret](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/guides/service_principal_client_secret)
 
+```
+az ad sp create-for-rbac --role="Contributor" --scopes="/subscriptions/SUBSCRIPTION_ID"'
+
+{
+  "appId": "...",
+  "displayName": "...",
+  "name": "...",
+  "password": "...",
+  "tenant": "..."
+}
+```
+
+Disse verdiene mapper til Terraform slik:
+```
+client_id = appId
+client_secret = password
+tenant_id = tenant
+```
+
+Test login:
+`az login --service-principal -u APP_ID -p PASSWORD --tenant TENANT`
+
+Bruk i GitHub Actions. Må legges inn i repository secrets:
+```
+env:
+  ARM_CLIENT_ID: ${{ secrets.ARM_CLIENT_ID }}
+  ARM_CLIENT_SECRET: ${{ secrets.ARM_CLIENT_SECRET }}
+  ARM_SUBSCRIPTION_ID: ${{ secrets.ARM_SUBSCRIPTION_ID }}
+  ARM_TENANT_ID: ${{ secrets.ARM_TENANT_ID }}
+```
+
+
 ## State i backend
 [Tutorial: Store Terraform state in Azure Storage](https://docs.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage)
 [Storage Account som backend for state](https://www.terraform.io/docs/language/settings/backends/azurerm.html)
