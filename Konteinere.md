@@ -1,7 +1,7 @@
-# GitHub Packages - ghcr.io
+# [GitHub Packages - ghcr.io](https://docs.github.com/en/packages/working-with-a-github-packages-registry)
 
 ```
-export CR_PAT=YOUR_TOKEN
+export CR_PAT=PAT_FOR_GITHUB_PACKAGES
 echo $CR_PAT | docker login ghcr.io -u jostyposty --password-stdin
 
 docker pull ghcr.io/jostyposty/test-konteinerbygging:full
