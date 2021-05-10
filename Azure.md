@@ -21,6 +21,9 @@ Uansett, dette fungerer ikke for Linuz Consumption Plan per nå [mer info](https
 
 # Terraform
 
+## Diverse linker
+- [Deploying Multiple Environments with Terraform](https://medium.com/capital-one-tech/deploying-multiple-environments-with-terraform-kubernetes-7b7f389e622)
+
 ## GitHub Actions
 - [GitHub Action - Setup Terraform](https://github.com/marketplace/actions/hashicorp-setup-terraform)
 - [Automate Terraform with GitHub Actions](https://learn.hashicorp.com/tutorials/terraform/github-actions)
