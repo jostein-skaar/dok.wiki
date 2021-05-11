@@ -28,6 +28,6 @@ Kan bruke en matrix-strategi slik at det lages flere bygg.
 
 ### [Versjonering](https://github.com/actions/toolkit/blob/master/docs/action-versioning.md)
 ```
-git tag -fa v1 -m "Update v1 tag"
+git tag -fa v1 -m "Oppdaterer v1-taggen"
 git push origin v1 --force
 ```
