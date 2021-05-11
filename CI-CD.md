@@ -1,9 +1,11 @@
 # GitHub Actions
-[Creating Actions](https://docs.github.com/en/actions/creating-actions/about-actions)
-[Toolkit for Node.js](https://github.com/actions/toolkit)
+- [Creating Actions](https://docs.github.com/en/actions/creating-actions/about-actions)
+- [Toolkit for Node.js](https://github.com/actions/toolkit)
 
-[Create a JavaScript Action using TypeScript](https://github.com/actions/typescript-action)
-- Bygger lokalt
+## [Create a JavaScript Action using TypeScript](https://github.com/actions/typescript-action)
+- Bygger lokalt og ender opp med enten:
+-- En enkelt index.js.fil, eller
+-- JS-filer, node_modules og alt som trengs.
 
 ## [Versjonering](https://github.com/actions/toolkit/blob/master/docs/action-versioning.md)
 ```
