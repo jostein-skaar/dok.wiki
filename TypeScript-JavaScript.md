@@ -25,6 +25,7 @@ Sjekk ut muligheter for å lage en base [tsconfig.json](https://github.com/sindr
 Node.js 13.2.0 kommer med full ESM-støtte. Node.js 12 støtter ESM via flagget --experimental-module.
 
 Nyttig lesestoff rundt Node og ESM:
+- [Pure ESM package](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c)
 - [Get Ready For ESM](https://blog.sindresorhus.com/get-ready-for-esm-aa53530b3f77)
 - [Node Modules at War: Why CommonJS and ES Modules Can’t Get Along](https://redfin.engineering/node-modules-at-war-why-commonjs-and-es-modules-cant-get-along-9617135eeca1)
 - [Node.js/api/esm](https://nodejs.org/api/esm.html)
