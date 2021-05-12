@@ -6,7 +6,7 @@
 - "include": [] - Filer og patterns som skal være med
 - "exclude": [] - Filer og patterns fra include som skal ekskluderes
 - "compilerOptions": {}
-  - "target": ES2015/ES6 er et fint utgangspunkt
+  - "target": ES2020. Ellers sies det at ES2015/ES6 er et fint utgangspunkt
   - "rootDir": "src": Jeg bruker "src" her. Default er den lengste felles stien for ts-filer.
   - "outDir": "out": Jeg bruker "out" her. Default er side om side med ts-filene.
   - "sourceMap": true: Trengs for debugging.
