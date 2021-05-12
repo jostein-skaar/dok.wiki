@@ -10,7 +10,7 @@
   - "rootDir": "src": Jeg bruker "src" her. Default er den lengste felles stien for ts-filer.
   - "outDir": "out": Jeg bruker "out" her. Default er side om side med ts-filene.
   - "sourceMap": true: Trengs for debugging.
-  - module: Default via target er kanskje bra nok i mange tilfeller nå. Altså utelat hele feltet.
+  - module:
     - ESM ble fullt støttet fra Node.js 13.2.0. Tidligere kunne man bruke et flagg.
     - CommonJS: Sannsynligvis det man ønsker for node-prosjekter. Hvorfor? (Default hvis target er ES3 eller ES5.)
     - ES2015/ES6: Default dersom target er ES2015/ES6 eller nyere.
