@@ -65,3 +65,11 @@ env:
 ## State i backend
 [Tutorial: Store Terraform state in Azure Storage](https://docs.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage)
 [Storage Account som backend for state](https://www.terraform.io/docs/language/settings/backends/azurerm.html)
+
+
+# Service Principal og RBAC og sånn
+[Using Azure Service Principal for RBAC as Deployment Credential](https://github.com/Azure/functions-action#using-azure-service-principal-for-rbac-as-deployment-credential)
+Man kan gi mer spesifikk kontroll, men hvis man for eksempel oppretter ressursen med Terraform, så blir det litt høna og egget om å lage en RBAC akkurat for denne ressursen. Denne her gir tilgang for hele subscriptionen:
+```
+az ad sp create-for-rbac --name "mitt-app-navn" --role contributor --scopes /subscriptions/{SubscriptionId} --sdk-auth
+```
