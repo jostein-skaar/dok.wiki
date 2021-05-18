@@ -29,9 +29,10 @@ Uansett, dette fungerer ikke for Linuz Consumption Plan per nå [mer info](https
 - [Automate Terraform with GitHub Actions](https://learn.hashicorp.com/tutorials/terraform/github-actions)
 - [Azure Provider: Authenticating using a Service Principal with a Client Secret](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/guides/service_principal_client_secret)
 -[Eksempler azurerm](https://github.com/terraform-providers/terraform-provider-azurerm/tree/master/examples)
+-[Quickstart fra Azure-repoet](https://github.com/Azure/terraform/tree/master/quickstart)
 
 ```
-az ad sp create-for-rbac --role="Contributor" --scopes="/subscriptions/SUBSCRIPTION_ID"'
+az ad sp create-for-rbac --role="Contributor" --scopes="/subscriptions/SUBSCRIPTION_ID"
 
 {
   "appId": "...",
