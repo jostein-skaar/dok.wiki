@@ -79,6 +79,32 @@ env:
   ARM_TENANT_ID: ${{ secrets.ARM_TENANT_ID }}
 ```
 
+## Outputs til GHA Secrets
+```
+    steps:
+      - run: echo "environment er ${{ env.miljo }}"
+      - uses: actions/checkout@v2
+      - uses: hashicorp/setup-terraform@v1
+        with:
+          terraform_version: '>=1.0.0'
+          terraform_wrapper: false
+
+      # terraform init, apply etc...
+
+      # For at dette skal fungere, må vi ha satt: terraform_wrapper: false.
+      - name: Call terraform output
+        id: terraform-output
+        run: echo "::set-output name=sbn_default_primary_connection_string::$(terraform -chdir="${{ env.iac_mappe }}" output sbn_default_primary_connection_string)"
+
+      - uses: gliech/create-github-secret-action@v1
+        with:
+          name: test2
+          value: ${{ steps.terraform-output.outputs.sbn_default_primary_connection_string }}
+          pa_token: ${{ secrets.gh_token }}
+
+      # Dette er en hack for å kunne se hva som er i en secret.
+      - run: echo ${{ secrets.test2 }} | sed 's/./& /g'
+```
 
 ## State i backend
 [Tutorial: Store Terraform state in Azure Storage](https://docs.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage)
