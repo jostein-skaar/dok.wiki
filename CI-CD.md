@@ -90,17 +90,13 @@ env:
           terraform_wrapper: false
 
       # terraform init, apply etc...
-
-      # For at dette skal fungere, må vi ha satt: terraform_wrapper: false.
-      - name: Call terraform output
-        id: terraform-output
-        run: echo "::set-output name=sbn_default_primary_connection_string::$(terraform -chdir="${{ env.iac_mappe }}" output sbn_default_primary_connection_string)"
-
-      - uses: gliech/create-github-secret-action@v1
-        with:
-          name: test2
-          value: ${{ steps.terraform-output.outputs.sbn_default_primary_connection_string }}
-          pa_token: ${{ secrets.gh_token }}
+      
+      - name: gh secret set
+        shell: bash
+        run: |
+          gh auth login --with-token <<< "${{ secrets.gh_token }}"          
+          gh secret set AZURE_STATIC_WEB_APPS_API_TOKEN --body $(terraform -chdir="${{ env.iac_mappe }}" output swa_token)          
+          gh secret set FA_HOSTNAME --body $(terraform -chdir="${{ env.iac_mappe }}" output fa_hostname)     
 
       # Dette er en hack for å kunne se hva som er i en secret.
       - run: echo ${{ secrets.test2 }} | sed 's/./& /g'
