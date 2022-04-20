@@ -19,3 +19,12 @@ Brukes lettest slik: `"StorageAccountConnectionString": "UseDevelopmentStorage=t
 
 Uansett, dette fungerer ikke for Linuz Consumption Plan per nå [mer info](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer?tabs=csharp#ncrontab-time-zones).
 
+# Azure Storage
+Dotnet: https://docs.microsoft.com/en-us/dotnet/api/overview/azure/storage
+
+## Azure Tables
+NuGet: Azure.Data.Tables
+
+## Azure Blobs
+NuGet: Azure.Storage.Blobs
+
