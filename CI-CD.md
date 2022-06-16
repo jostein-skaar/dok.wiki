@@ -113,3 +113,6 @@ Man kan gi mer spesifikk kontroll, men hvis man for eksempel oppretter ressursen
 ```
 az ad sp create-for-rbac --name "mitt-app-navn" --role contributor --scopes /subscriptions/{SubscriptionId} --sdk-auth
 ```
+
+# Octopus
+For å bruke variabler som er satt i et steg med `Set-OctopusVariable`, må man sette en vanlig prosjektvariabel (eller lignende?) og referere slik: `#{Octopus.Action[Navnet til steget].Output.Variabelnavnet}`
