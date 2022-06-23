@@ -28,3 +28,12 @@ NuGet: Azure.Data.Tables
 ## Azure Blobs
 NuGet: Azure.Storage.Blobs
 
+### Index tags
+Tags på en blob blir automatisk indeksert, og dette kan derfor brukes for å søke etter blobber. Men det har en del mangler:
+- azurite støtter ikke tags
+- kloning av en container bevarer ikke tags (den bevarer metadata)
+- azcopy tar ikke med tags når en blob blir kopiert
+- maks 10 søkbare tags
+- bruker man Object replication så blir ikke tags kopiert (kun metadata)
+- når man tar undelete på en blob, så blir den ikke reindeksert. Man må inn og pirke og gjøre en endring for at LastModified skal bli oppdatert og bloben bli reindeksert
+
