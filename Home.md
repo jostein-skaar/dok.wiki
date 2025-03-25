@@ -23,3 +23,15 @@ git remote set-head origin -a
 	autoUpdate = true
 ```
 
+### Egne profiler for forskjellige filområder
+Legg til dette i git config-en:
+```
+[includeIf "gitdir:C:/X/"]
+	path = C:/Users/USERNAME/.gitconfig_PROFILE
+```
+Hvor .gitconfig_PROFILE er en vanlig config hvor man kan overskrive for eksempel user:
+```
+[user]
+	name = NAME
+	email = EMAIL
+```
